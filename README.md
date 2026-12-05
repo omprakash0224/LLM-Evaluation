@@ -1,14 +1,14 @@
-# LLM Evaluation — Study Notes & Interview Cheatsheet
+# LLM Evaluation: Study Notes & Interview Cheatsheet
 
 Comprehensive study notes and an interview-ready quick-reference cheatsheet on **Evaluating Large Language Models (LLMs) and RAG Applications**, based on the **CampusX** YouTube playlist:
 
-> **Source Playlist:** [CampusX — LLM Evaluation YouTube Playlist](https://youtube.com/playlist?list=PLEneLIDJFpcA&si=ND7Iprf9UL11QXs7)
+> **Source Playlist:** [CampusX: LLM Evaluation YouTube Playlist](https://youtube.com/playlist?list=PLEneLIDJFpcA&si=ND7Iprf9UL11QXs7)
 
 ---
 
 ## Quick Start
 
-* **Preparing for an Interview?** Start with **[CHEATSHEET.md](CHEATSHEET.md)** — a condensed pre-interview revision guide covering mental models, formulas, paradoxes, CI/CD gating, code snippets, and rapid-fire Q&A.
+* **Preparing for an Interview?** Start with **[CHEATSHEET.md](CHEATSHEET.md)**, a condensed pre-interview revision guide covering mental models, formulas, paradoxes, CI/CD gating, code snippets, and rapid-fire Q&A.
 * **Learning Deeply?** Read the lecture notes in order below, progressing from evaluation foundations to model benchmarking, RAG component/pipeline testing, operational telemetry, regression gating, and production monitoring.
 
 ---
